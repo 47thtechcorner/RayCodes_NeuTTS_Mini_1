@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:01,800
+Welcome back to Ray Codes. This
+
+2
+00:00:01,800 --> 00:00:03,760
+intro was cloned locally from six
+
+3
+00:00:03,760 --> 00:00:06,120
+seconds of audio and generated without
+
+4
+00:00:06,120 --> 00:00:06,860
+a G P U.

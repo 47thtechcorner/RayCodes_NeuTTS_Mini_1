@@ -1,0 +1,1 @@
+Running local AI agents usually lock up your graphic card and freezes your computer screen while waiting for answers.

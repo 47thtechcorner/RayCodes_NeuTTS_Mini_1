@@ -1,0 +1,11 @@
+NASA Artemis I Mission Countdown & Early Flight Milestones (Source: NASA Artemis I Press Kit)
+
+L-47 hours 40 minutes: The launch team arrives at Firing Room 1 in the Launch Control Center, and the official countdown begins.
+L-42 hours to L-41 hours 30 minutes: Orion spacecraft power-up checks are completed on Launch Complex 39B.
+L-38 hours 30 minutes to L-35 hours 30 minutes: The Interim Cryogenic Propulsion Stage, or ICPS, powers up for flight readiness.
+L-34 hours to L-33 hours 20 minutes: The Space Launch System core stage powers up and enters cryogenic loading preparation.
+L-9 hours 40 minutes: A built-in countdown hold lasts 2 hours and 30 minutes for final weather and tanking reviews.
+T-00:00:00: Liftoff. SLS and Orion clear Launch Pad 39B at Kennedy Space Center.
+MET 00:08:03: Main Engine Cut Off completes, and the core stage separates from the upper stack.
+MET 01:25:00: The ICPS executes an approximately 20-minute trans-lunar injection burn, sending Orion toward the Moon.
+MET 02:00:00: Orion separates from the ICPS, which then deploys 10 CubeSats into deep space.
